@@ -46,7 +46,6 @@ else{const y=N(v);if(J(y))return y;ad(y)}}}
 if(k==5)return o;
 if(k==4)return n;
 return k==0?(_f(s)?s||0:E(_m)):k==1?(n?(_f(s)?s/n||0:E(_m)):E(_g)):k==2?(n?lo:0):n?hi:0}
-function EN(a){const o=[];for(const x of a){const v=N(W(x));if(J(v))return v;o.push(v)}return o}
 function F(n,a){
 const g='SUM,AVERAGE,MIN,MAX,COUNT,CONCAT'.split(',').indexOf(n);
 if(g>=0)return A(g,a);
